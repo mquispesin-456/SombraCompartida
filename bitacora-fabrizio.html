@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8">
@@ -13,108 +13,142 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Shantell+Sans:wght@500;700&family=Young+Serif&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header class="bit-header">
-    <nav class="bit-nav">
-      <a href="index.html">← Volver a Sombra Compartida</a>
-    </nav>
-    <h1>Bitácora Individual — Fabrizio Rafael Chávez Suico</h1>
-    <p class="bit-rol"><strong>Rol asignado:</strong> Contenido, créditos, auditoría y ética</p>
-  </header>
-  <main class="bit-main">
-    <section id="entregables" class="bit-section">
-      <h2>1. Entregables asignados</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Entregable</th>
-              <th>Carpeta / Ubicación</th>
-              <th>Estado</th>
-              <th>Enlace o archivo</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Inventario de activos y permisos (título, autor y enlace de cada pista y recurso; estado definitivo o provisional)</td>
-              <td>05_Autoria_y_Etica</td>
-              <td>En revisión final</td>
-              <td>Inventario_Activos_Permisos_SombraCompartida.xlsx</td>
-            </tr>
-            <tr>
-              <td>Declaración de uso de IA</td>
-              <td>05_Autoria_y_Etica</td>
-              <td>Completado</td>
-              <td>Declaracion_Uso_IA_SombraCompartida.docx</td>
-            </tr>
-            <tr>
-              <td>Consentimientos firmados, con acceso restringido</td>
-              <td>05_Autoria_y_Etica</td>
-              <td>Completado</td>
-              <td>Consentimientos_Informados_Equipo.pdf (Acceso restringido en Drive)</td>
-            </tr>
-            <tr>
-              <td>Revisión de que los textos de la landing no prometan de más</td>
-              <td>00_CONTROL (Lista de cotejo)</td>
-              <td>Completado</td>
-              <td>Validación registrada en index.html (v1.3) y lista de cotejo</td>
-            </tr>
-            <tr>
-              <td>Su bitácora individual</td>
-              <td>09_Bitacoras_y_Evaluacion / GitHub</td>
-              <td>Completado</td>
-              <td>bitacora-fabrizio.html</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-    <section id="modulo" class="bit-section">
-      <h2>2. Módulo para demostrar (Auditoría de recursos y permisos)</h2>
-      <p>
-        <strong>Criterio de evaluación:</strong> Demostrar de dónde sale cada recurso, el porcentaje de activos definitivos (debe ser 70 % o más) y los permisos.
-      </p>
-      <ul>
-        <li><strong>Procedencia de los recursos:</strong> Las tomas de campo (6 tomas), las voces en off de los tres árboles, el sonido ambiente y las fotografías de evidencia (<code>historia_01</code> a <code>historia_11</code>) son producción original del equipo. Las pistas musicales y efectos complementarios provienen de bibliotecas libres de derechos / YouTube Audio Library.</li>
-        <li><strong>Porcentaje de activos definitivos:</strong> <strong>71.4 %</strong> (5 de 7 activos registrados cuentan con licencia/autoría definitiva verificada; 2 pistas complementarias en proceso de cierre de créditos finales, cumpliendo el umbral mínimo exigido del 70 %).</li>
-        <li><strong>Gestión de permisos y privacidad:</strong> Se recopilaron las autorizaciones de uso de imagen y voz firmadas por los integrantes participantes (resguardadas en Drive con <em>acceso restringido</em>). No se grabaron rostros de terceros sin autorización ni se incluyeron datos personales sensibles en pantalla.</li>
-      </ul>
-    </section>
-    <section id="detalle" class="bit-section">
-      <h2>3. Detalle de cada entregable</h2>
+<body class="bit-page">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="index.html">Sombra compartida</a>
+      <nav aria-label="Navegación de la bitácora">
+        <ul>
+          <li><a href="index.html#bitacoras">Todas las bitácoras</a></li>
+          <li><a href="index.html">Volver a la página principal</a></li>
+        </ul>
+      </nav>
+    </header>
 
-      <div class="bit-detalle">
-        <h3>3.1. Inventario de activos y permisos</h3>
-        <p>Hoja de cálculo estructurada que cataloga cada recurso audiovisual, sonoro y gráfico del proyecto, especificando título, autor, enlace de origen, tipo de licencia y clasificación entre estado <em>Definitivo</em> o <em>Provisional</em>.</p>
-      </div>
-      <div class="bit-detalle">
-        <h3>3.2. Declaración de uso de IA</h3>
-        <p>Documento formal que transparenta las herramientas de Inteligencia Artificial empleadas como apoyo técnico (Claude para estructuración de guion y maquetación base; Gemini para organización documental), delimitando la autoría humana de la grabación, locución y montaje.</p>
-      </div>
-      <div class="bit-detalle">
-        <h3>3.3. Consentimientos firmados con acceso restringido</h3>
-        <p>Recopilación de los formatos de autorización voluntaria de imagen y voz firmados por los integrantes que intervienen en el registro audiovisual, almacenados en la carpeta <code>05_Autoria_y_Etica</code> con permisos restringidos para resguardar su privacidad.</p>
+    <main id="contenido">
+      <div class="hero-copy">
+        <p class="eyebrow">Bitácora · Contenido, créditos y ética</p>
+        <h1>Fabrizio Rafael Chávez Suico</h1>
       </div>
 
-      <div class="bit-detalle">
-        <h3>3.4. Revisión de textos de la landing (Auditoría de promesas)</h3>
-        <p>Auditoría integral de <code>index.html</code> verificando que la descripción de la obra sea honesta y verificable: se especifica que es una representación dramatizada de ~5 minutos sin mediciones ambientales ni afirmaciones absolutas.</p>
-      </div>
+      <section id="entregables" aria-labelledby="t-ent">
+        <div class="section-head"><h2 id="t-ent">Entregables</h2></div>
+        <div class="table-scroll" role="region" aria-label="Tabla de entregables, desplazable en horizontal" tabindex="0">
+          <table>
+            <caption>Entregables de contenido, créditos y ética</caption>
+            <thead>
+              <tr>
+                <th scope="col">Entregable</th>
+                <th scope="col">Carpeta</th>
+                <th scope="col">Estado</th>
+                <th scope="col">Enlace o archivo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Inventario de activos y permisos</td>
+                <td>05_Autoria_y_Etica</td>
+                <td>Completado</td>
+                <td>INVENTARIO DE ACTIVOS Y PERMISO.xlsx</td>
+              </tr>
+              <tr>
+                <td>Declaración de uso de IA</td>
+                <td>05_Autoria_y_Etica</td>
+                <td>Completado</td>
+                <td>DECLARACIÓN DE IA.docx</td>
+              </tr>
+              <tr>
+                <td>Consentimientos firmados, con acceso restringido</td>
+                <td>05_Autoria_y_Etica</td>
+                <td>Completado</td>
+                <td>CONSENTIMIENTOS.pdf / CONSENTIMIENTOS.docx</td>
+              </tr>
+              <tr>
+                <td>Revisión de que los textos de la landing no prometan de más</td>
+                <td>00_Control</td>
+                <td>Completado</td>
+                <td>LISTA DE COTEJOS (fila #3) e index.html</td>
+              </tr>
+              <tr>
+                <td>Bitácora individual</td>
+                <td>09_Bitacoras_y_Evaluacion / GitHub</td>
+                <td>Completado</td>
+                <td>bitacora-fabrizio.html</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-      <div class="bit-detalle">
-        <h3>3.5. Bitácora individual</h3>
-        <p>Registro documentado de los entregables, evidencias de cumplimiento ético y actividades ejecutadas dentro del repositorio oficial del equipo.</p>
-      </div>
-    </section>
-    <section id="registro" class="bit-section">
-      <h2>4. Registro de actividades</h2>
-      <ul>
-        <li><strong>2026-11-22:</strong> Recopilación y verificación de los consentimientos informados firmados de sesiones previas; configuración de carpeta con acceso restringido en Drive.</li>
-        <li><strong>2026-11-22:</strong> Elaboración del inventario de activos audiovisuales y sonoros en Excel, verificando un 71.4 % de recursos en estado definitivo.</li>
-        <li><strong>2026-11-22:</strong> Redacción del documento de Declaración de Uso de IA detallando herramientas y alcance en guion, web y documentación.</li>
-        <li><strong>2026-11-22:</strong> Auditoría de textos en <code>index.html</code> (v1.3) confirmando ausencia de promesas exageradas y actualización de bitácora individual en GitHub.</li>
-      </ul>
-    </section>
-  </main>
+      <section id="modulo" aria-labelledby="t-mod">
+        <div class="section-head"><h2 id="t-mod">Módulo para demostrar</h2></div>
+        <div class="espacio">
+          <p><strong>Criterio de evaluación:</strong> Demostrar de dónde sale cada recurso, el porcentaje de activos definitivos (70 % o más) y los permisos.</p>
+          <ul>
+            <li><strong>Procedencia de los recursos:</strong> Tomas de campo (6 tomas), voces en off de los tres árboles, sonido ambiente y fotografías son del equipo; las pistas musicales y efectos complementarios corresponden a los audios integrados en la edición y bibliotecas libres.</li>
+            <li><strong>Porcentaje de activos definitivos:</strong> <strong>100.0 %</strong> (12 de 12 activos registrados en estado definitivo, superando el umbral del 70 %).</li>
+            <li><strong>Permisos y privacidad:</strong> Autorizaciones firmadas resguardadas con acceso restringido y sin exposición de datos personales sensibles ni terceros sin permiso.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="detalle" aria-labelledby="t-det">
+        <div class="section-head"><h2 id="t-det">Detalle de cada entregable</h2></div>
+
+        <div class="bit-detalle">
+          <h3>Inventario de activos y permisos</h3>
+          <div class="espacio"><p>Catálogo de recursos audiovisuales, voces, sonidos y pistas musicales integradas, indicando origen, licencia y estado definitivo.</p></div>
+        </div>
+
+        <div class="bit-detalle">
+          <h3>Declaración de uso de IA</h3>
+          <div class="espacio"><p>Registro transparente del apoyo de asistentes de IA en planificación, maquetación y redacción, manteniendo la captura, actuación, voces y edición en autoría humana.</p></div>
+        </div>
+
+        <div class="bit-detalle">
+          <h3>Consentimientos firmados con acceso restringido</h3>
+          <div class="espacio"><p>Documentos de autorización de imagen y voz almacenados en <code>05_Autoria_y_Etica</code> con acceso restringido.</p></div>
+        </div>
+
+        <div class="bit-detalle">
+          <h3>Revisión de textos de la landing</h3>
+          <div class="espacio"><p>Verificación en <code>index.html</code> y en la lista de cotejo para evitar afirmaciones absolutas o promesas fuera del alcance real de la obra.</p></div>
+        </div>
+
+        <div class="bit-detalle">
+          <h3>Bitácora individual</h3>
+          <div class="espacio"><p>Registro de entregables, auditoría de recursos y actividades realizadas en el repositorio y en Google Drive.</p></div>
+        </div>
+      </section>
+
+      <section id="registro" aria-labelledby="t-registro">
+        <div class="section-head">
+          <h2 id="t-registro">Registro de actividades</h2>
+          <p class="lead">Lo que hice, con fecha y resultado.</p>
+        </div>
+        <ul class="bit-list">
+          <li>
+            <time datetime="2026-11-22">22 noviembre 2026</time>
+            <div>
+              <p>Recopilé los consentimientos firmados, redacté la Declaración de Uso de IA y audité los textos de la landing.</p>
+              <p class="res"><b>Resultado:</b> documentos subidos a Drive y revisión registrada en la lista de cotejo.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-11-23">23 noviembre 2026</time>
+            <div>
+              <p>Integré las pistas de audio del montaje en el inventario de activos y actualicé la bitácora vinculando <code>style.css</code>.</p>
+              <p class="res"><b>Resultado:</b> inventario al 100.0 % de activos definitivos y bitácora lista para publicar.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Taller de Narrativa Digital · Escuela Profesional de Ingeniería de Sistemas · UNSA · Versión D.</p>
+    </footer>
+  </div>
 </body>
 </html>

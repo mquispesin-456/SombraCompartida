@@ -12,24 +12,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Shantell+Sans:wght@500;700&family=Young+Serif&display=swap">
 <link rel="stylesheet" href="style.css">
-<!-- ===== AJUSTES v2 · prueba con usuarios (29-nov-2026) · solo visualización. Todo lo marcado como v2 es nuevo. ===== -->
-<style id="ajustes-v2">
-/* V2-02 · botón Jugar visible y separado del texto */
-.btn.jugar { min-height: 56px; font-size: 1.1rem; border-width: 3px; }
-.jugar-bloque { margin-top: 24px; padding: 22px; border: 2px solid var(--accent); border-radius: 8px;
-  background: var(--surface); display: flex; flex-direction: column; align-items: flex-start; gap: 12px; max-width: 62ch; }
-/* V2-03 · aviso de uso de IA visible desde la portada */
-.aviso-ia { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--accent); }
-.credito-destacado { border: 2px solid var(--accent); border-radius: 8px; background: var(--surface); padding: 20px; }
-/* V2-04 · texto de notas más grande (era 0.92rem) */
-.small, .callout { font-size: 1rem; }
-/* V2-06 · "Leer el diálogo" se ve como botón con flecha */
-details > summary { list-style: none; display: inline-flex; width: fit-content; border: 2px solid var(--accent);
-  border-radius: 6px; padding: 8px 14px; background: var(--surface); }
-details > summary::-webkit-details-marker { display: none; }
-details > summary::after { content: " \25BE"; }
-details[open] > summary::after { content: " \25B4"; }
-</style>
 </head>
 <body>
 
@@ -44,6 +26,7 @@ details[open] > summary::after { content: " \25B4"; }
         <li><a href="#video">El video</a></li>
         <li><a href="#historia">La historia</a></li>
         <li><a href="#accion">Qué puedes hacer</a></li>
+        <li><a href="#piezas">Infograma y cómic</a></li>
         <li><a href="#creditos">Créditos</a></li>
         <li><a href="#bitacoras">Bitácoras</a></li>
       </ul>
@@ -57,15 +40,10 @@ details[open] > summary::after { content: " \25B4"; }
         <h1>Sombra compartida</h1>
         <p class="promise">Tres árboles miran cómo pasa el campus. Una botella, un papel, un tomatodo: lo que dejamos o recogemos se nota en la sombra que compartimos.</p>
         <p class="audience">Para la comunidad universitaria y para quien cruza el campus a diario.</p>
-        <!-- v2 · V2-01: "Ver el video" en la portada (antes solo estaba dentro de la sección El video) -->
-        <!-- v2 · V2-02: "Jugar la historia" en la portada, en botón grande -->
         <div class="cta-row">
-          <a class="btn primary" href="https://youtu.be/p-xjTOGY5D0" target="_blank" rel="noopener">Ver el video<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
-          <a class="btn secondary jugar" href="historia.html">Jugar la historia</a>
-          <a class="btn secondary" href="#historia">Leer las 6 tomas</a>
+          <a class="btn primary" href="#historia">Ver la historia</a>
+          <a class="btn secondary" href="#accion">Qué puedes hacer</a>
         </div>
-        <!-- v2 · V2-03: enlace directo al aviso de uso de IA -->
-        <a class="aviso-ia" href="#uso-ia">¿Quién lo hizo y se usó IA? Ver créditos</a>
       </div>
       <figure>
         <img src="locacion.jpg" width="912" height="671"
@@ -227,12 +205,8 @@ details[open] > summary::after { content: " \25B4"; }
     <section id="accion" aria-labelledby="t-accion">
       <div class="section-head">
         <h2 id="t-accion">Qué puedes hacer</h2>
+        <a class="btn primary" href="historia.html">Jugar la historia</a>
         <p class="lead">Separamos lo que se ve en el video, lo que el equipo interpreta y lo que cualquiera puede hacer mañana.</p>
-      </div>
-      <!-- v2 · V2-02: bloque propio para jugar, separado del texto -->
-      <div class="jugar-bloque">
-        <p><b>¿Quieres decidir qué pasa con la basura?</b> La versión interactiva tiene tres finales.</p>
-        <a class="btn primary jugar" href="historia.html">Jugar la historia</a>
       </div>
       <div class="triad">
         <div>
@@ -265,6 +239,29 @@ details[open] > summary::after { content: " \25B4"; }
       <p class="callout small">Las escenas son una representación hecha por el equipo. El video no presenta mediciones ni cifras ambientales, y no busca culpar a nadie: en la historia, el cambio empieza cuando alguien se detiene a mirar.</p>
     </section>
 
+    <section id="piezas" aria-labelledby="t-piezas">
+      <div class="section-head">
+        <h2 id="t-piezas">Infograma y cómic</h2>
+        <p class="lead">La misma historia en dos formatos para compartir: un infograma con tres gestos y un cómic de dos páginas.</p>
+      </div>
+      <div class="piezas-grid">
+        <figure class="pieza-infograma">
+          <a href="infograma.pdf" target="_blank" rel="noopener"><img src="infograma.jpg" width="1000" height="2500" loading="lazy" alt="Infograma “Sostenibilidad en el campus universitario: 3 gestos que cambian el rumbo del ambiente”. Mismo lugar, mismo encuadre: lo único que cambió fue lo que decidimos dejar. En Arequipa el cemento y el asfalto queman bajo el sol, y la sombra de los árboles de Sociales e Ingeniería es el espacio más usado del campus para repasar, comer y descansar. Los tres gestos: recoge lo propio (guarda tus envolturas y botella antes de correr a examen), usa tomatodo (una botella reutilizable evita el plástico de cada día) y levanta uno ajeno (si ves un papel en el pasto, llévalo contigo). Tu acción de hoy: antes de pararte de la sombra, mira el pasto, llévate todo lo tuyo y, si puedes, una cosa más."></a>
+          <figcaption>Infograma reflexivo. <a href="infograma.pdf" target="_blank" rel="noopener">Abrir en PDF<span class="sr-only"> (se abre en una pestaña nueva)</span></a>.</figcaption>
+        </figure>
+        <div class="pieza-comic">
+          <figure>
+            <img src="comic_1.jpg" width="1400" height="1120" loading="lazy" alt="Cómic Sombra compartida, página 1, en cuatro viñetas. 1: dos estudiantes repasan bajo un árbol junto a una botella y envolturas; uno dice: “Es solo una botella. Más tarde pasa alguien a limpiar.” 2: salen corriendo y uno dice: “Son las 10:05. Vámonos, lo dejo para después.” Un árbol molesto comenta: “¡Genial! Otra botella de plástico para mi colección.” 3: el otro estudiante vuelve a recoger la basura y dice: “Siempre creemos que es trabajo de otro.” 4: el primero reflexiona: “Tenía razón. Si todos pensamos así, nunca habrá sombra limpia donde sentarse.”">
+            <figcaption>Cómic, página 1.</figcaption>
+          </figure>
+          <figure>
+            <img src="comic_2.jpg" width="1400" height="1120" loading="lazy" alt="Cómic Sombra compartida, página 2. El estudiante, sentado bajo el árbol con un tomatodo, dice: “Me compré el que me dijiste.” Un árbol con un libro dice: “La piel necesita sentir el calor para valorar una hoja.” Luego el estudiante recoge un papel del pasto junto a las raíces, con la frase: “No somos un adorno del camino, somos su refugio.” — Árbol Sabio. Un árbol pequeño exclama: “¡Oh! ¡Entonces eso era aprender!”">
+            <figcaption>Cómic, página 2.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section id="creditos" aria-labelledby="t-creditos">
       <div class="section-head">
         <h2 id="t-creditos">Créditos y transparencia</h2>
@@ -295,8 +292,7 @@ details[open] > summary::after { content: " \25B4"; }
           <h3>Música y sonido</h3>
           <p>Pistas y efectos gratuitos tomados de YouTube. Título, autor y enlace de cada pista se agregarán al cerrar la edición.</p>
         </div>
-        <!-- v2 · V2-03: tarjeta destacada para el uso de IA -->
-        <div class="credito-destacado" id="uso-ia">
+        <div>
           <h3>Uso de IA</h3>
           <p>La historia, la locación, la actuación y las voces son del equipo. Se usó Claude, un asistente de IA, para organizar el guion técnico.</p>
         </div>

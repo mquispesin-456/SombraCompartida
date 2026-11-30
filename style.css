@@ -211,3 +211,8 @@ td.vacio { color: var(--muted); }
 .evidencia img { border: 1px solid var(--line); border-radius: 4px; }
 .evidencia figcaption { margin-top: 0; }
 .criterio { margin: 0; padding-left: 1.1em; display: flex; flex-direction: column; gap: 8px; max-width: 70ch; }
+/* Infograma y cómic */
+.piezas-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 24px; align-items: start; }
+.pieza-comic { display: grid; gap: 20px; }
+.pieza-infograma img, .pieza-comic img { border: 1px solid var(--line); }
+@media (max-width: 760px) { .piezas-grid { grid-template-columns: 1fr; } }

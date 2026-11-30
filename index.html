@@ -12,6 +12,24 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Shantell+Sans:wght@500;700&family=Young+Serif&display=swap">
 <link rel="stylesheet" href="style.css">
+<!-- ===== AJUSTES v2 · prueba con usuarios (29-nov-2026) · solo visualización. Todo lo marcado como v2 es nuevo. ===== -->
+<style id="ajustes-v2">
+/* V2-02 · botón Jugar visible y separado del texto */
+.btn.jugar { min-height: 56px; font-size: 1.1rem; border-width: 3px; }
+.jugar-bloque { margin-top: 24px; padding: 22px; border: 2px solid var(--accent); border-radius: 8px;
+  background: var(--surface); display: flex; flex-direction: column; align-items: flex-start; gap: 12px; max-width: 62ch; }
+/* V2-03 · aviso de uso de IA visible desde la portada */
+.aviso-ia { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--accent); }
+.credito-destacado { border: 2px solid var(--accent); border-radius: 8px; background: var(--surface); padding: 20px; }
+/* V2-04 · texto de notas más grande (era 0.92rem) */
+.small, .callout { font-size: 1rem; }
+/* V2-06 · "Leer el diálogo" se ve como botón con flecha */
+details > summary { list-style: none; display: inline-flex; width: fit-content; border: 2px solid var(--accent);
+  border-radius: 6px; padding: 8px 14px; background: var(--surface); }
+details > summary::-webkit-details-marker { display: none; }
+details > summary::after { content: " \25BE"; }
+details[open] > summary::after { content: " \25B4"; }
+</style>
 </head>
 <body>
 
@@ -39,10 +57,15 @@
         <h1>Sombra compartida</h1>
         <p class="promise">Tres árboles miran cómo pasa el campus. Una botella, un papel, un tomatodo: lo que dejamos o recogemos se nota en la sombra que compartimos.</p>
         <p class="audience">Para la comunidad universitaria y para quien cruza el campus a diario.</p>
+        <!-- v2 · V2-01: "Ver el video" en la portada (antes solo estaba dentro de la sección El video) -->
+        <!-- v2 · V2-02: "Jugar la historia" en la portada, en botón grande -->
         <div class="cta-row">
-          <a class="btn primary" href="#historia">Ver la historia</a>
-          <a class="btn secondary" href="#accion">Qué puedes hacer</a>
+          <a class="btn primary" href="https://youtu.be/p-xjTOGY5D0" target="_blank" rel="noopener">Ver el video<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+          <a class="btn secondary jugar" href="historia.html">Jugar la historia</a>
+          <a class="btn secondary" href="#historia">Leer las 6 tomas</a>
         </div>
+        <!-- v2 · V2-03: enlace directo al aviso de uso de IA -->
+        <a class="aviso-ia" href="#uso-ia">¿Quién lo hizo y se usó IA? Ver créditos</a>
       </div>
       <figure>
         <img src="locacion.jpg" width="912" height="671"
@@ -204,8 +227,12 @@
     <section id="accion" aria-labelledby="t-accion">
       <div class="section-head">
         <h2 id="t-accion">Qué puedes hacer</h2>
-        <a class="btn primary" href="historia.html">Jugar la historia</a>
         <p class="lead">Separamos lo que se ve en el video, lo que el equipo interpreta y lo que cualquiera puede hacer mañana.</p>
+      </div>
+      <!-- v2 · V2-02: bloque propio para jugar, separado del texto -->
+      <div class="jugar-bloque">
+        <p><b>¿Quieres decidir qué pasa con la basura?</b> La versión interactiva tiene tres finales.</p>
+        <a class="btn primary jugar" href="historia.html">Jugar la historia</a>
       </div>
       <div class="triad">
         <div>
@@ -268,7 +295,8 @@
           <h3>Música y sonido</h3>
           <p>Pistas y efectos gratuitos tomados de YouTube. Título, autor y enlace de cada pista se agregarán al cerrar la edición.</p>
         </div>
-        <div>
+        <!-- v2 · V2-03: tarjeta destacada para el uso de IA -->
+        <div class="credito-destacado" id="uso-ia">
           <h3>Uso de IA</h3>
           <p>La historia, la locación, la actuación y las voces son del equipo. Se usó Claude, un asistente de IA, para organizar el guion técnico.</p>
         </div>
